@@ -1,3 +1,5 @@
+
+
 # Bootstrap sidenav
 
 Bootstrap official website style sidebar navigation plugin!
@@ -26,7 +28,7 @@ Bootstrap official website style sidebar navigation plugin!
 <script src="sidenav.js"></script>
 ```
 
-### Via data attritube
+### Via data attribute
 
 ```html
 <div id="post" 
